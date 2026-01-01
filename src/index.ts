@@ -1,3 +1,3 @@
-export function makeHello(name: string) {
-	return `Hello from ${name}!`;
-}
+export * from "./input-action";
+export * from "./input-binding";
+export * from "./input-context";
